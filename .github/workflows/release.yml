@@ -1,0 +1,25 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build
+        run: make build
+
+      - name: ZIP
+        run: zip -r SpotifyBar.zip SpotifyBar.app
+
+      - name: Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: SpotifyBar.zip
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

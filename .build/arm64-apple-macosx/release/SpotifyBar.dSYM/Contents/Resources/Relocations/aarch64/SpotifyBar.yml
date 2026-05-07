@@ -1,0 +1,51 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/jsw/SpotifyBar/.build/arm64-apple-macosx/release/SpotifyBar'
+relocations:
+  - { offset: 0xED796, size: 0x8, addend: 0x0, symName: _SpotifyBar_main, symObjAddr: 0x0, symBinAddr: 0x1000010F0, symSize: 0x8C }
+  - { offset: 0xED7BA, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar3appSo13NSApplicationCvp', symObjAddr: 0x15D0, symBinAddr: 0x10000CC48, symSize: 0x0 }
+  - { offset: 0xED7D4, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar8delegateAA11AppDelegateCvp', symObjAddr: 0x15D8, symBinAddr: 0x10000CC50, symSize: 0x0 }
+  - { offset: 0xED805, size: 0x8, addend: 0x0, symName: _SpotifyBar_main, symObjAddr: 0x0, symBinAddr: 0x1000010F0, symSize: 0x8C }
+  - { offset: 0xEDBFC, size: 0x8, addend: 0x0, symName: '_$sSo7NSTimerCIeghg_ABIeyBhy_TR', symObjAddr: 0x5B0, symBinAddr: 0x10000172C, symSize: 0x4C }
+  - { offset: 0xEDC6A, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar11AppDelegateCfETo', symObjAddr: 0xAC4, symBinAddr: 0x100001C40, symSize: 0x48 }
+  - { offset: 0xEDC99, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar11AppDelegateCMa', symObjAddr: 0xB0C, symBinAddr: 0x100001C88, symSize: 0x20 }
+  - { offset: 0xEDCD5, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar11AppDelegateC29applicationDidFinishLaunchingyy10Foundation12NotificationVFySo7NSTimerCYbcfU_TA', symObjAddr: 0xBF4, symBinAddr: 0x100001D70, symSize: 0x8 }
+  - { offset: 0xEDCE9, size: 0x8, addend: 0x0, symName: _block_copy_helper, symObjAddr: 0xBFC, symBinAddr: 0x100001D78, symSize: 0x10 }
+  - { offset: 0xEDCFD, size: 0x8, addend: 0x0, symName: _block_destroy_helper, symObjAddr: 0xC0C, symBinAddr: 0x100001D88, symSize: 0x8 }
+  - { offset: 0xEDD11, size: 0x8, addend: 0x0, symName: '_$sSo17OS_dispatch_queueCMa', symObjAddr: 0xC14, symBinAddr: 0x100001D90, symSize: 0x44 }
+  - { offset: 0xEDD25, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar11AppDelegateC7refresh33_EAA33117647A2F50BCF43A9DCE06C472LLyyFyyYbcfU_TA', symObjAddr: 0xC7C, symBinAddr: 0x100001DF8, symSize: 0x8 }
+  - { offset: 0xEDD39, size: 0x8, addend: 0x0, symName: '_$s8Dispatch0A13WorkItemFlagsVACs10SetAlgebraAAWl', symObjAddr: 0xC84, symBinAddr: 0x100001E00, symSize: 0x44 }
+  - { offset: 0xEDD4D, size: 0x8, addend: 0x0, symName: ___swift_instantiateConcreteTypeFromMangledNameV2, symObjAddr: 0xCC8, symBinAddr: 0x100001E44, symSize: 0x50 }
+  - { offset: 0xEDD61, size: 0x8, addend: 0x0, symName: '_$sSay8Dispatch0A13WorkItemFlagsVGSayxGSTsWl', symObjAddr: 0xD18, symBinAddr: 0x100001E94, symSize: 0x50 }
+  - { offset: 0xEDD75, size: 0x8, addend: 0x0, symName: ___swift_instantiateConcreteTypeFromMangledNameAbstractV2, symObjAddr: 0xD68, symBinAddr: 0x100001EE4, symSize: 0x54 }
+  - { offset: 0xEDD89, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar11AppDelegateC7refresh33_EAA33117647A2F50BCF43A9DCE06C472LLyyFyyYbcfU_yyScMYccfU_TA', symObjAddr: 0xDE8, symBinAddr: 0x100001F64, symSize: 0x10 }
+  - { offset: 0xEDDB7, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar11AppDelegateC29applicationDidFinishLaunchingyy10Foundation12NotificationVF', symObjAddr: 0x0, symBinAddr: 0x10000117C, symSize: 0x318 }
+  - { offset: 0xEDEE9, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar11AppDelegateC29applicationDidFinishLaunchingyy10Foundation12NotificationVFySo7NSTimerCYbcfU_', symObjAddr: 0x55C, symBinAddr: 0x1000016D8, symSize: 0x54 }
+  - { offset: 0xEDF58, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar11AppDelegateC7refresh33_EAA33117647A2F50BCF43A9DCE06C472LLyyF', symObjAddr: 0x318, symBinAddr: 0x100001494, symSize: 0x244 }
+  - { offset: 0xEDFA6, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar11AppDelegateC7refresh33_EAA33117647A2F50BCF43A9DCE06C472LLyyFyyYbcfU_', symObjAddr: 0x6E8, symBinAddr: 0x100001864, symSize: 0x260 }
+  - { offset: 0xEE0A1, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar11AppDelegateC7refresh33_EAA33117647A2F50BCF43A9DCE06C472LLyyFyyYbcfU_yyScMYccfU_', symObjAddr: 0x948, symBinAddr: 0x100001AC4, symSize: 0xAC }
+  - { offset: 0xEE12D, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar11AppDelegateC29applicationDidFinishLaunchingyy10Foundation12NotificationVFTo', symObjAddr: 0x5FC, symBinAddr: 0x100001778, symSize: 0xA0 }
+  - { offset: 0xEE148, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar11AppDelegateC12menuWillOpenyySo6NSMenuCFTo', symObjAddr: 0x69C, symBinAddr: 0x100001818, symSize: 0x4C }
+  - { offset: 0xEE1BC, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar11AppDelegateCACycfcTo', symObjAddr: 0xA24, symBinAddr: 0x100001BA0, symSize: 0x6C }
+  - { offset: 0xEE1F1, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar11AppDelegateCfD', symObjAddr: 0xA90, symBinAddr: 0x100001C0C, symSize: 0x34 }
+  - { offset: 0xEE22D, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar11AppDelegateC12menuWillOpenyySo6NSMenuCFTf4dn_n', symObjAddr: 0xB2C, symBinAddr: 0x100001CA8, symSize: 0xA4 }
+  - { offset: 0xEE341, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar18PlayerControlsViewC12playPauseBtn33_36F33F93FEC0B22EFDC947B6905A007ALLSo8NSButtonCvpfiAGyXEfU_', symObjAddr: 0x0, symBinAddr: 0x100001F8C, symSize: 0xF0 }
+  - { offset: 0xEE61B, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar18PlayerControlsViewCfETo', symObjAddr: 0x8E0, symBinAddr: 0x10000286C, symSize: 0x10 }
+  - { offset: 0xEE64A, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar18PlayerControlsViewCMa', symObjAddr: 0x8F0, symBinAddr: 0x10000287C, symSize: 0x20 }
+  - { offset: 0xEE65F, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar18PlayerControlsViewC12playPauseBtn33_36F33F93FEC0B22EFDC947B6905A007ALLSo8NSButtonCvpfiAGyXEfU_', symObjAddr: 0x0, symBinAddr: 0x100001F8C, symSize: 0xF0 }
+  - { offset: 0xEE73B, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar18PlayerControlsViewC5setup33_36F33F93FEC0B22EFDC947B6905A007ALLyyF', symObjAddr: 0xF0, symBinAddr: 0x10000207C, symSize: 0x3CC }
+  - { offset: 0xEE856, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar18PlayerControlsViewC5frameACSo6CGRectV_tcfcTo', symObjAddr: 0x4BC, symBinAddr: 0x100002448, symSize: 0x8C }
+  - { offset: 0xEE897, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar18PlayerControlsViewC5coderACSgSo7NSCoderC_tcfcTo', symObjAddr: 0x548, symBinAddr: 0x1000024D4, symSize: 0x60 }
+  - { offset: 0xEE8E1, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar18PlayerControlsViewC7makeBtn33_36F33F93FEC0B22EFDC947B6905A007ALLySo8NSButtonCSS_10ObjectiveC8SelectorVtF', symObjAddr: 0x5A8, symBinAddr: 0x100002534, symSize: 0x130 }
+  - { offset: 0xEE991, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar18PlayerControlsViewC10tappedPrev33_36F33F93FEC0B22EFDC947B6905A007ALLyyFTo', symObjAddr: 0x6D8, symBinAddr: 0x100002664, symSize: 0x9C }
+  - { offset: 0xEEA09, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar18PlayerControlsViewC10tappedPlay33_36F33F93FEC0B22EFDC947B6905A007ALLyyFTo', symObjAddr: 0x774, symBinAddr: 0x100002700, symSize: 0x9C }
+  - { offset: 0xEEA81, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar18PlayerControlsViewC10tappedNext33_36F33F93FEC0B22EFDC947B6905A007ALLyyFTo', symObjAddr: 0x810, symBinAddr: 0x10000279C, symSize: 0x9C }
+  - { offset: 0xEEADE, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar18PlayerControlsViewCfD', symObjAddr: 0x8AC, symBinAddr: 0x100002838, symSize: 0x34 }
+  - { offset: 0xEEB8C, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar0A6HelperO9osascript33_B61F463E103FD6DD0897A9A1805BF130LLyS2SFZTf4nd_n', symObjAddr: 0x0, symBinAddr: 0x1000028DC, symSize: 0x3CC }
+  - { offset: 0xEEC7A, size: 0x8, addend: 0x0, symName: '_$sSlsE6prefixy11SubSequenceQzSiFSS_Tg5Tf4ng_n', symObjAddr: 0x3CC, symBinAddr: 0x100002CA8, symSize: 0x88 }
+  - { offset: 0xEEDDF, size: 0x8, addend: 0x0, symName: '_$s10Foundation4DataV15_RepresentationOWOe', symObjAddr: 0x8BC, symBinAddr: 0x100003148, symSize: 0x40 }
+  - { offset: 0xEEDF3, size: 0x8, addend: 0x0, symName: '_$sS2SSysWl', symObjAddr: 0x8FC, symBinAddr: 0x100003188, symSize: 0x40 }
+  - { offset: 0xEEE2B, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar0A6HelperO9osascript33_B61F463E103FD6DD0897A9A1805BF130LLyS2SFZTf4nd_n', symObjAddr: 0x0, symBinAddr: 0x1000028DC, symSize: 0x3CC }
+  - { offset: 0xEEF7D, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar0A6HelperO12currentTitleSSyFZTf4d_n', symObjAddr: 0x454, symBinAddr: 0x100002D30, symSize: 0x1B4 }
+  - { offset: 0xEF05D, size: 0x8, addend: 0x0, symName: '_$s10SpotifyBar0A6HelperO3run33_B61F463E103FD6DD0897A9A1805BF130LLyySSFZTf4nd_n', symObjAddr: 0x608, symBinAddr: 0x100002EE4, symSize: 0x264 }
+...
